@@ -1,0 +1,30 @@
+form { 
+    background: white;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    border: 1px solid #ccc; 
+    padding: 25px; 
+    border-radius: 8px; 
+    width: 300px; 
+}
+
+input { 
+    width: 100%; 
+    margin-bottom: 10px; 
+    border-radius: 4px;
+    padding: 10px; 
+    box-sizing: border-box; 
+    border: solid 1px #b7b9bd;
+}
+
+input:focus-visible { 
+    border: solid 1px #9c9ea1 !important;
+}
+        
+button { 
+    width: 100%; 
+    padding: 10px; 
+    background-color: #28a745; 
+    color: white; 
+    border: none; 
+    cursor: pointer; 
+}

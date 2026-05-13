@@ -1,0 +1,27 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f2f5;
+    position: fixed;
+    inset: 0;
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+}
+
+.text-align__center {
+    text-align: center;
+}
+
+.text-color__error {
+    color: red; 
+    font-weight: bold;
+}
+
+.text-color__warning {
+    color: orange; 
+    font-weight: bold;
+}
+
+.input__disabled {
+    background: #e9ecef !important;
+}
